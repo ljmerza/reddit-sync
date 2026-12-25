@@ -18,3 +18,4 @@ packages = ["reddit_sync"]
 
 [project.scripts]
 reddit-sync = "reddit_sync:main"
+reddit-post = "reddit_sync.post:main"
